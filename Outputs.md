@@ -43,7 +43,7 @@ Each subhalo is labelled by a unique `TrackId`, which is fixed throughout its ev
 
 - Notes on *Field Subhalo*:
 
- Some subhalos identified by HBT+ are not contained within any FoF halo. These subhalos are called field subhalos, and can be identified by `HostHaloId==-1`. They also have `Rank=0` as each is considered to be its own central and host.
+  Some subhalos identified by HBT+ are not contained within any FoF halo. These subhalos are called field subhalos, and can be identified by `HostHaloId==-1`. They also have `Rank=0` as each is considered to be its own central and host.
 
 
 `MVir`, `RVirComoving`, etc are the virial mass and radius for each bound subhalo, obtained by searching for a spherical overdensity (SO) radius counting only the bound density. This could differ slightly from the SO quantities for the host halo defined using all the mass (no matter bound or not) enclosed in a sphere. At low redshift, the 200Mean mass can be underestimated by 10%. However, the 200Crit and the tophat virial masses are generally unbiased since almost all the masses inside these two radii are found in the bound structure of the FoF halo. 
